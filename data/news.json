@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T19:40:56.759Z",
+  "generatedAt": "2026-12-18T23:35:06.928Z",
   "sources": [
     {
       "id": "gdelt",
@@ -18,7 +18,7 @@
       "id": "bbc-world",
       "sourceType": "rsshub",
       "status": "fallback",
-      "count": 21,
+      "count": 22,
       "transport": "native-rss"
     },
     {
@@ -45,15 +45,59 @@
   ],
   "stories": [
     {
-      "id": "ece50441735fabfc2fb1",
-      "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "source": "The Guardian",
+      "id": "da1a2bfb0891841bf69b",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "sourceType": "rsshub",
-      "sourceId": "guardian-world",
+      "sourceId": "bbc-world",
       "topic": "world",
-      "publishedAt": "2026-12-18T19:33:44.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "publishedAt": "2026-12-18T23:17:49.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "c2124e05d806c046bde8",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T23:01:59.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "4837de002588dff7e26b",
+      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:59:22.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "d0216e34e07778ec4fc4",
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:43:57.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "aec9b3356666164c21e0",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:41:40.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "98397a910613a7b79fae",
@@ -63,41 +107,393 @@
       "sourceType": "rsshub",
       "sourceId": "guardian-world",
       "topic": "world",
-      "publishedAt": "2026-12-18T19:23:16.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "publishedAt": "2026-12-18T22:38:29.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "3b518463d9fa8c0f0ad0",
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:38:28.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "39305413e142e258c8fd",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:26:37.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "c79cc1165c6406c23337",
+      "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:21:51.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "698c3bb1f2bb5ea3f4f8",
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:14:40.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "cb6fbca2cac08ce946d0",
+      "title": "China launches new remote sensing satellite",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:02:14.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "ece50441735fabfc2fb1",
+      "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T22:00:36.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "716efc5767f1c444383a",
+      "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:54:43.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "b38d954d2d6ce4ece2e3",
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "source": "immich.app",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T21:51:46.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "b2d1bae88ddc464505f3",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "portwatch-vi.xyz",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T21:47:17.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "58b8ca80cd2715647e90",
+      "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:45:18.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "3040a44c85de53a00293",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:45:15.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "6ff6bbb4e32bd58d5db3",
+      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:38:49.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "001c0c3c8a9d1376e1eb",
+      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:34:12.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "e6add1f9ecd4c70860c7",
+      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:29:35.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "2de08e7d5c983f2c5b31",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "source": "reuters.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T21:27:37.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "3989a83618124f0d54a2",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "dev.meta.ai",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T21:24:54.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "79ec5dcd8c9bf25fb6b4",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T21:18:24.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "8d76e4de44fb72688dc7",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "knoxcall.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T20:56:56.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "ecbf520ce86f916e3885",
+      "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:55:57.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "383511202b8d4ed0e4e3",
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:53:31.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "7f0fda0ac2ec3e9e13b8",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "cockroachlabs.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T20:50:26.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "c629a0fcb6a1042f9054",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:48:02.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "1992cf5828904d371624",
+      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:47:45.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "5ce4338dea053b7ae4f1",
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:47:38.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "ce4f5c93d251e836ddd1",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:23:54.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "892b2789d4b2feb30ff9",
+      "title": "How tricky will it be to scrap the House of Lords?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:08:53.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "a4532e0c346f9182eea0",
+      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:06:49.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "8752a9626bb9f6f14cf3",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "source": "bongo.cat",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T20:06:49.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "edf81b5f95d8019d8f8d",
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:06:26.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "2d0e2758e0a175b18351",
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T20:06:01.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "112950f810608be66474",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T19:57:35.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "f6de8fae77277eeded1f",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "github.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-18T19:57:18.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "2c631a0759f50e9a1a8f",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-18T19:55:02.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
+    },
+    {
+      "id": "227073a7a836e2dfa390",
+      "title": "Serbia raises death toll from arms factory explosions to 16 people",
+      "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-18T19:47:42.000Z",
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "041a8a88be46b8ec3bfb",
-      "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "source": "The Guardian",
       "sourceType": "rsshub",
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-18T19:23:13.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "ceba70b54a5c91a000b1",
-      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
-      "source": "vrt.be",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T19:22:34.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "8bc1f8e27491bdb8ca91",
-      "title": "Eleven former officials sue Trump administration for revoking security clearances",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T19:21:16.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "1b7917a4d81d2aef2c68",
@@ -108,18 +504,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-18T19:16:22.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3098ee9f1c44018739cc",
-      "title": "US brands nihilist Manic Murder Cult as foreign terrorist organization",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/manic-murder-cult-foreign-terrorist-organization",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T19:15:12.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "19d02f67c5ff2e20e2e6",
@@ -130,18 +515,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-18T19:13:43.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "d84fe3efb75efe4575e9",
-      "title": "Family of Olivia Kim Quinn call for charges against off-duty CBP officer who shot her",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T19:10:37.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "4faab88f81e4b72e1411",
@@ -152,7 +526,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-18T19:09:26.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "245d02f76c47e352d3e0",
@@ -163,18 +537,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-18T18:50:52.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "7d0d14a724acd389a708",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "source": "earthquake.usgs.gov",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T18:48:12.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "e38a1770a3ca33997928",
@@ -185,7 +548,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-18T18:46:43.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "92b0abe5dba6eedb9b0f",
@@ -196,7 +559,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-18T18:45:27.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     },
     {
       "id": "57361e45cda38f33f8f2",
@@ -207,370 +570,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-18T18:23:18.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3040a44c85de53a00293",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T18:22:59.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "dac1308081e24a48a6c3",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "source": "therecord.media",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T18:20:59.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "ecbf520ce86f916e3885",
-      "title": "Glasgow indoor carnival evacuated after people injured on ride",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T18:20:41.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "422c14a3f6ccdcf84ae2",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "source": "project-elyx.github.io",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T18:06:01.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "bcd83a8c656f002ac6e7",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "source": "github.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T18:04:36.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "e5a6deb84fd91da3f8e4",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:58:54.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "552e55b78cf668d7fdc4",
-      "title": "US farm bill passes Senate, heads to Trump for signature",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:58:07.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "740d8e5249a5eab36f27",
-      "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:56:38.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3e9d7462b68b4f6ea373",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:51:44.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "1951b704bfb1a4bd284e",
-      "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:47:02.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "59283b4c56680fc41cc5",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:38:45.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3f4636f97b13a4025a50",
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:18:16.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "c0c75ce481783ce1ab73",
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:17:44.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "ced1c0097eb31da2f1e1",
-      "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:15:12.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "d6649394891bf0a6dfbf",
-      "title": "Belgian forgery investigators seize thousands of artworks",
-      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:04:16.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "0da433588fc01a3c0ee3",
-      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:00:44.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "53758300a67328787e76",
-      "title": "Shootout in Glenville: Uncovered",
-      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "0083f3196b05878ec79e",
-      "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T16:58:07.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "1e2af6fbbb3897830d52",
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T16:35:11.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "0b275bd234be7de6925d",
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T16:34:30.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "d5f66f509930544b5d8f",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "blog.google",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T16:33:12.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "e53cf84bf1adf7cdec04",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T16:25:48.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3367a3b49017c3f605a8",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T16:24:32.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "41281fd0f73f29229a77",
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T16:17:39.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "496e24f305498e1dfd3c",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "source": "github.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T16:15:01.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "54074e258ff9ea75eec3",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "source": "openai.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T16:04:39.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "bd9f7436b623e6aad615",
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-18T15:53:15.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "32a938a4db501dbb2568",
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-18T15:52:14.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "98b3216cadce4f2657ee",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-18T15:51:58.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3670ab133eb8caabd7dd",
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T15:38:16.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "0a7555d10f997c9c65d9",
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-18T15:33:47.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "1b6b0a0033f4981ad617",
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-18T15:26:52.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
-    },
-    {
-      "id": "3a13c726594b47fffc8c",
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "source": "developers.googleblog.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-18T14:57:47.000Z",
-      "discoveredAt": "2026-12-18T19:40:56.759Z"
+      "discoveredAt": "2026-12-18T23:35:06.928Z"
     }
   ]
 }
