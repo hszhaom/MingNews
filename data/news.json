@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:30:28.722Z",
+  "generatedAt": "2026-12-23T00:41:34.433Z",
   "sources": [
     {
       "id": "gdelt",
@@ -18,7 +18,7 @@
       "id": "bbc-world",
       "sourceType": "rsshub",
       "status": "fallback",
-      "count": 28,
+      "count": 30,
       "transport": "native-rss"
     },
     {
@@ -45,37 +45,433 @@
   ],
   "stories": [
     {
-      "id": "152eeedb7612342f292e",
-      "title": "Trump confirms cut-price deal to sell American Red Cross HQ for his library",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "id": "b3a6388e89d6cddd91aa",
+      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "source": "The Guardian",
       "sourceType": "rsshub",
       "sourceId": "guardian-world",
       "topic": "world",
-      "publishedAt": "2026-12-22T20:09:51.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "publishedAt": "2026-12-23T00:19:13.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "dbd9be5be1f47cddc87b",
+      "title": "Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-23T00:14:09.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "f44b85b2e300cc7453d0",
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "source": "themarginalian.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-23T00:08:06.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "2f003fd780ffc974b2af",
+      "title": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "source": "deadlanguagesociety.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-23T00:06:52.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "d1638f4b63624884a246",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "b3a9baa9c87d05484f52",
+      "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T23:42:52.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "18b09a03e62099090935",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T23:41:27.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "4f5181c71a722a1023c5",
+      "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T23:31:47.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "78918d02ea49290ccf79",
+      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T23:00:15.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "578268a8d14aa9a37de0",
+      "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:55:51.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "34c3310e20b92aacde26",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:55:17.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "b655fe2a4fcf2ba6b7ff",
+      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:52:59.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "17f9cbb0bb294e740558",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "source": "tellviolet.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-22T22:48:24.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "05a303217c9ef2e575ba",
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "openai.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-22T22:40:46.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "9a9e74c7b6e2da621f29",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:36:31.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "1a646cb9250b1739a4f9",
+      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:32:56.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "e1343441ccc2d6fe701a",
+      "title": "Crane falls onto six-storey apartment building in Istanbul",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:17:06.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "673edea9ba5f3ab779bf",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:17:03.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "60884c0dbeec119fb075",
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:13:39.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "88970e045ed29aa70774",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T22:06:12.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "19e67a7be94f9813130c",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "mistral.ai",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "4be4325f27cc247e0034",
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:34:26.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "c511a092aed534bdb0b9",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:33:45.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "d716f44dbb2d0c9d81a3",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:32:03.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "553fa085e7d7a6743dd0",
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:31:52.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "f97e23f0bf75cfb3db67",
+      "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+      "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:31:11.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "3d2d7a8e0192618b08f0",
+      "title": "Are Hezbollah protests an existential fight?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:26:19.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "673487cddf12234b236f",
+      "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+      "url": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:22:22.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "4a10713854a2cc747f5f",
+      "title": "Blackouts and high prices dim Christmas in Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:21:46.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "4c07c62750817fa09ff6",
+      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:19:02.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "85d287566307678ca0e6",
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T21:09:30.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "7341b04527a84760b268",
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T20:57:23.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "b8985a4d698f355f1668",
+      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T20:57:10.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "f18b22b215bb0ed7d4f4",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "source": "github.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-22T20:37:35.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "0f2bafe3b2d017afed39",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "source": "openrouter.ai",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "c553ed0756bc379b8ab6",
+      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-22T20:27:52.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "51bbf9b791202b9469ba",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T20:13:34.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
+    },
+    {
+      "id": "dbc9daa894462d63be31",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-22T20:04:03.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "4dfd70a8cac18ecb5085",
-      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
       "source": "Al Jazeera English",
       "sourceType": "rsshub",
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-22T20:01:27.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "b655fe2a4fcf2ba6b7ff",
-      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T19:59:35.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "0d1e961d7e0243a45447",
@@ -86,7 +482,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-22T19:57:51.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "01ea37c2462996ba5dc5",
@@ -97,7 +493,7 @@
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2026-12-22T19:56:29.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "8df77e9617abc9687b1f",
@@ -108,29 +504,18 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-22T19:52:54.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
-      "id": "18b09a03e62099090935",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T19:51:49.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "b3a6388e89d6cddd91aa",
-      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T19:48:52.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "id": "3dfee51dbd73b060c5cb",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "blog.google",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "dd3a5bb2e1da0ec789ba",
@@ -141,7 +526,7 @@
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2026-12-22T19:46:26.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "b0b923f432512082646c",
@@ -152,7 +537,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-22T19:40:30.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "9636d9f11c3032e7a458",
@@ -163,7 +548,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-22T19:39:23.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "5e775736a340385a42d1",
@@ -174,7 +559,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-22T19:32:42.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     },
     {
       "id": "19cecb369419495ed0c3",
@@ -185,392 +570,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-22T19:30:41.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "567731b7d09ab062779d",
-      "title": "Bad Santa: ex-chief of SantaCon charity bar crawl pleads guilty to tax charge",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T19:28:31.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "1837fd4e2245f1995b6b",
-      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T19:25:15.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "2bb18032df2c28ea9b68",
-      "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
-      "url": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
-      "source": "worldmosquitoprogram.org",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-22T19:19:08.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "1dbe7187eaa4c8fad47f",
-      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-      "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T19:15:10.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "01a5c73bc6efb151a6cf",
-      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:47:59.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "de5d88ede18a9e661e02",
-      "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:43:32.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "55d180ecc256f27b11a1",
-      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:38:08.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "e362eecb2313cba49809",
-      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:34:17.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "e3d477130ec459cdb223",
-      "title": "France’s Macron proposes new multinational force in Lebanon",
-      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:29:48.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "1a646cb9250b1739a4f9",
-      "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:28:05.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "9f39d0d565bf8b1a293e",
-      "title": "Former military officer loses challenge against Afghanistan killings inquiry",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:17:04.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "3923293acab2373beca5",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "source": "Hacker News",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-22T18:13:58.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "b92e44493f5db599c6c5",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:05:19.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "69b56e7dec2f9170e194",
-      "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:01:51.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "bd8b35964c5365022038",
-      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T18:00:09.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "7b1def862e29212b8e11",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:58:06.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "19380a840a97e1a830b5",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "source": "garygitton.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-22T17:56:45.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "35523203637e34147a1d",
-      "title": "CDC releases a measles-response plan, but it's short on specifics",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:51:18.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "fbc80084acc3b4f3671a",
-      "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:50:37.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "6b8cd4d02badc4eb0fdc",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:38:10.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "2b6529742b71eeac597b",
-      "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:30:41.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "ddd3570d09c44cf8df40",
-      "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – as it happened",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:25:09.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "679a6df9f788a238df09",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "claude.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-22T17:21:32.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "786fb9f624731d95c9a3",
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:15:14.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "dfd84b20bf95e9d3d71f",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:11:51.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "895cca713555a171062b",
-      "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T17:11:27.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "e29447ae86313301b42f",
-      "title": "You probably want to train your own decision model",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "source": "gradiated.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-22T16:53:20.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "ef1d3e2f4e32db9b26d5",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T16:41:08.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "99026772f5dff9c0ba4d",
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T16:40:36.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "e4e816593d7f9a5514e3",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T16:35:18.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "d9dc6c19c00abf33b4fa",
-      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-22T16:12:09.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "8cc072dc29afc5314f3d",
-      "title": "Diego Maradona: The people’s anti-colonial footballer",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T16:03:58.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "3e5bf4c21d6822ce0689",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "mistral.ai",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-22T15:58:09.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "8732a79ea319d9c7b85d",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-22T15:57:53.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
-    },
-    {
-      "id": "a63b275097adf31e9171",
-      "title": "India’s coal mine disaster: Families clash with government over delays",
-      "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-22T15:55:13.000Z",
-      "discoveredAt": "2026-12-22T20:30:28.722Z"
+      "discoveredAt": "2026-12-23T00:41:34.433Z"
     }
   ]
 }
