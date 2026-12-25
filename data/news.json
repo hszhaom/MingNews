@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:09:30.715Z",
+  "generatedAt": "2026-12-25T20:49:20.905Z",
   "sources": [
     {
       "id": "gdelt",
@@ -18,7 +18,7 @@
       "id": "bbc-world",
       "sourceType": "rsshub",
       "status": "fallback",
-      "count": 26,
+      "count": 24,
       "transport": "native-rss"
     },
     {
@@ -45,15 +45,433 @@
   ],
   "stories": [
     {
+      "id": "bfdae7bb8b14b7a9eabc",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T20:18:38.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "f542c17e45a4cfff2b1c",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T20:12:52.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "3518549ecd76129f7407",
+      "title": "New York governor extends moratorium on datacenters until end of 2027",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T20:12:36.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "e6a8a0b4e6ef860ab5a5",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "source": "mpov.timmorgan.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "1259f653ad5863e4995a",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "twitter.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "d9d12853c3c150aaf587",
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "source": "github.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "60ae3ea58dd16a676bb2",
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T19:45:43.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "75e52bf72b46c7325e56",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T19:26:38.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "21789916de850cf0d4c6",
+      "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T19:15:56.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "7d133a430fa0329dba7d",
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T19:15:44.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "0633cc0096e4c15b7052",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "source": "typesafe.ai",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T19:15:02.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "13d4a0d145c1c9879793",
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T19:12:43.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "528e6321fbd2add0c164",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+      "source": "NPR News",
+      "sourceType": "rsshub",
+      "sourceId": "npr-news",
+      "topic": "world",
+      "publishedAt": "2026-12-25T18:50:32.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "19346544c43f707354d8",
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T18:45:31.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "1dc9561e31705e0b4748",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "washingtonpost.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "c84cd62b2429dd7bf548",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "source": "austinhenley.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "76c7d279bc705a71262f",
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T18:23:08.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "d084d9967aa0b00fa6f5",
+      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T18:18:20.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "3ab1f5d354de3fefce67",
+      "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+      "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T18:06:22.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "1f702447bc5ab4c1ffee",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "freenet.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "396394827588a7ad7c7c",
+      "title": "What makes a quantum programming language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "source": "abhamra.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T17:59:16.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "79146b33f9e2f528646d",
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T17:57:12.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "42b74fba9bce118c5467",
+      "title": "Air attack kills two at Yemen fuel port",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T17:51:58.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "cb652fa7356336f93f91",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "github.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T17:48:18.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "44c2a97e0d115e5499ee",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "developers.googleblog.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T17:35:19.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "59a668fe52aa3d0f63ef",
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "source": "NPR News",
+      "sourceType": "rsshub",
+      "sourceId": "npr-news",
+      "topic": "world",
+      "publishedAt": "2026-12-25T17:33:44.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "1c664f2b5312d48287ef",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T17:30:13.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "e9e9fd645e8e54f8120a",
+      "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T16:49:53.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "f30c5b2b39a0254f8094",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "source": "rejigged.app",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T16:49:28.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "835f178ef15e54290fa5",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T16:09:27.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "133392b9d0b4e85bbfe2",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T16:09:00.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "62f77d4ddf9d91aac245",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "docs.inference.coop",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "977dd5f6b313084e6740",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "ed914d8cb9dfef3c045a",
+      "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+      "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T15:30:56.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "b5c40aae8813fe150384",
+      "title": "Europe’s far right says it is saving Christmas; but from whom?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T15:11:51.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "e8798151830f2f1b1be8",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T15:10:36.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "7d93555dfb3daddf0a7a",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T15:10:00.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "b197ecb487e2fada4ec9",
+      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-25T15:02:20.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
       "id": "8a6d7fe4c83ab98448b9",
-      "title": "Potent US storm knocks out power for hundreds of thousands",
+      "title": "Potent US Christmas storm knocks out power and disrupts travel",
       "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
       "source": "The Guardian",
       "sourceType": "rsshub",
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-25T15:00:48.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "da2f7bc08c9ff95b27b9",
@@ -64,7 +482,7 @@
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2026-12-25T14:59:10.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "dd88f4d6545e2b68c698",
@@ -75,7 +493,18 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-25T14:57:53.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "898bbb4544b9be5be75e",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-25T14:55:53.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "4a82aaca3c8351bd16b6",
@@ -86,7 +515,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-25T14:29:32.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "a61313e75d2246b90fda",
@@ -97,18 +526,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-25T14:28:11.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "b9c7e997902ca48964dc",
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "source": "crypto.news",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T14:24:43.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "61d1dfb10b17ee663a49",
@@ -119,7 +537,18 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-25T14:15:09.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
+    },
+    {
+      "id": "29785e3848eb4ff468be",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "source": "github.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-25T14:05:26.000Z",
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "6e48c1f1e40fa63475ff",
@@ -130,7 +559,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-25T14:01:20.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     },
     {
       "id": "173d62e089afedbb1b62",
@@ -141,436 +570,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-25T14:00:56.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "c1754c2e0a5ead83d8a4",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T14:00:54.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "300e79a978d954be63ea",
-      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "source": "codewithrails.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T14:00:12.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "8561ce065e3cd2a92a63",
-      "title": "The Grug Brained Developer",
-      "url": "https://grugbrain.dev/",
-      "source": "grugbrain.dev",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T13:35:44.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "1c664f2b5312d48287ef",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T13:26:26.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "384094a9cb4bbc412d0c",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T13:23:27.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "f535926134f0822c8ea4",
-      "title": "Ruby 4.1.0 Released",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "source": "ruby-lang.org",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T13:10:21.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "523362927da6fdee61e8",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T13:03:48.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "c56962a0e4172954fccb",
-      "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T13:00:54.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "70f3a7e0423f25824251",
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "source": "hol.org",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T12:52:34.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "c98b06a8815b28fb5165",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "source": "twitter.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T12:45:18.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "004243b84b8e36f6b714",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:38:55.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "27dc380829c3048e97db",
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "source": "science.org",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T12:36:02.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "b7109aef09426246c258",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:21:37.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "4e761b1c9cb830abb0ea",
-      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:20:19.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "e5f52b3141145d29436d",
-      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:05:58.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "1fe8736f75bf51b2c1e2",
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:05:27.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "439083a4ff115fd149ca",
-      "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:00:54.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "4891297a2df8cabb7888",
-      "title": "How AI companies can avoid paying their fair share",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "c8248402922eebc8b6bc",
-      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T11:58:39.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "873d3ef410f6b1e7c379",
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "source": "pixelart.studio",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T11:34:31.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "87dd23ff1a8ab0aac173",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T11:32:57.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "7ef057d4711bf0b58fed",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T11:17:31.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "a756c2995a7bc765e130",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "source": "japan.kfc.co.jp",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-25T11:12:12.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "c5ca58721e9138735704",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T10:56:42.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "86bb0b9ed9b5b017f06f",
-      "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T10:51:45.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "74855104f1e0993ea593",
-      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T10:48:41.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "7022d4954844ac479680",
-      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T10:37:24.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "a4e5ea2ec01f34de638f",
-      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T10:04:12.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "8df139e138551d28c5a6",
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "4d498629f27d015e00de",
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:54:06.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "d9695ff70073076f9d88",
-      "title": "Morning news brief",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:47:36.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "5fddcfe1a7f0b8725c4f",
-      "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:47:07.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "c2ddd938cc387200d94f",
-      "title": "Woman recalls how she became an organ donor for a child",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-      "source": "NPR News",
-      "sourceType": "rsshub",
-      "sourceId": "npr-news",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:46:32.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "961eaf4f58c2d4640ae1",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:45:58.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "21dde5f0648efe1ae1d9",
-      "title": "The language of Jesus, on the lips of Syria’s children",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:28:42.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "41225beb8b6aa4e7f2d7",
-      "title": "Syrians celebrate Christmas amid instability",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T09:00:52.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "755b6d833c5327b16d5f",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T08:54:51.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "24b246529fbaf9b2e544",
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-25T08:50:57.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
-    },
-    {
-      "id": "5617850d8b5502f8e336",
-      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-25T08:49:21.000Z",
-      "discoveredAt": "2026-12-25T15:09:30.715Z"
+      "discoveredAt": "2026-12-25T20:49:20.905Z"
     }
   ]
 }
