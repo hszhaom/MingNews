@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T19:03:54.925Z",
+  "generatedAt": "2026-12-26T22:44:30.031Z",
   "sources": [
     {
       "id": "gdelt",
@@ -18,7 +18,7 @@
       "id": "bbc-world",
       "sourceType": "rsshub",
       "status": "fallback",
-      "count": 29,
+      "count": 30,
       "transport": "native-rss"
     },
     {
@@ -45,15 +45,125 @@
   ],
   "stories": [
     {
-      "id": "71a67b355a98c127cda9",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "id": "f24f93a5946c19d2ff24",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T22:19:57.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "e31d59641e03b1ba53b1",
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2026-12-26T21:51:28.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "6923044411b3fa153df4",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T21:44:53.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "688adc098e3025f959af",
+      "title": "Reflections on Gandhi (1949)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "source": "orwellfoundation.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-26T21:38:21.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "c6caf96f59b1a3418f4a",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "sourceType": "rsshub",
       "sourceId": "bbc-world",
       "topic": "world",
-      "publishedAt": "2026-12-26T18:27:47.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "publishedAt": "2026-12-26T21:38:10.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "06e391760a9fc8b3a32b",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T21:37:24.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "c26a277afc0d34415f78",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T21:25:48.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "b99730e751c808aad962",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T21:21:51.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "7a96a868f270f03c8619",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "lesswrong.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-26T21:18:28.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "a39d058d3a3a3314a306",
+      "title": "Embrace the suck",
+      "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "source": "arslan.io",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-26T21:16:53.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "b4771dfe587c55033ea7",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T20:47:28.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "a0c3d31fea72fdaaeff8",
@@ -63,8 +173,107 @@
       "sourceType": "rsshub",
       "sourceId": "bbc-world",
       "topic": "world",
-      "publishedAt": "2026-12-26T18:18:43.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "publishedAt": "2026-12-26T20:45:16.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "e215725bd8437c820dcb",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "ukpirateradio.co.uk",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-26T20:44:20.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "173c2179f3844891ccfb",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-26T20:33:37.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "6f0bb4cdf45ea2bf9308",
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "source": "rysana.com",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2026-12-26T20:23:20.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "c2ff918cfb4fddaefda7",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T20:22:46.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "562d13f30ff147559c13",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T19:31:34.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "8c25958ea3fa972b3c24",
+      "title": "Can the US block China’s access to AI chips?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T19:04:00.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "ca00577a794f4e339845",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-26T19:03:59.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "ecc68f4d5e7322d023da",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2026-12-26T18:44:12.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
+    },
+    {
+      "id": "71a67b355a98c127cda9",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2026-12-26T18:27:47.000Z",
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "86c9b1da4e3dea58f58f",
@@ -75,7 +284,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T17:54:47.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "3f483554b01dc027a735",
@@ -86,18 +295,7 @@
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2026-12-26T17:35:31.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "c98127a17945221df898",
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "source": "surgehq.ai",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T17:32:50.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "57c397606cb0317d914e",
@@ -108,7 +306,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-26T17:24:42.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "1f79bb96ea575710f8c0",
@@ -119,7 +317,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T17:24:30.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "195039d58c2c27f961c3",
@@ -130,7 +328,7 @@
       "sourceId": "npr-news",
       "topic": "world",
       "publishedAt": "2026-12-26T17:13:16.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "898bbb4544b9be5be75e",
@@ -141,7 +339,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-26T17:10:46.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "a37ad356316c2b9c78fe",
@@ -152,7 +350,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T17:05:04.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "84840bebecd1acdf15a7",
@@ -163,7 +361,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T16:55:29.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "5c8af20c943e53b7e8e9",
@@ -174,18 +372,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-26T16:50:08.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "93bd122e16a5957ffd95",
-      "title": "My blog does not have DNSSEC any more",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "source": "ralfj.de",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T16:48:44.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "41a07f670976962d3c52",
@@ -196,7 +383,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-26T16:48:08.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "6394640c883bf1c898cb",
@@ -207,7 +394,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-26T16:44:55.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "b419b8418961223ab137",
@@ -218,7 +405,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T16:39:26.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "b548e10f6f860923cda3",
@@ -229,7 +416,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-26T16:23:08.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "45cdc552181d9f317c42",
@@ -240,7 +427,7 @@
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "458577b4eab5d0f276e0",
@@ -251,18 +438,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-26T16:14:23.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "d2bb3670ed9360164bba",
-      "title": "Global Blackboard service outage due to security incident",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "source": "status.blackboard.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T16:09:16.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "f2b7dadcfb853a6a98d5",
@@ -273,7 +449,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T15:46:05.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "8949ac35ea59580a1487",
@@ -284,7 +460,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T15:43:43.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "bc1cf05fe0fbaea18b05",
@@ -295,7 +471,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T15:42:01.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "2bfc5188c795b22060b0",
@@ -306,18 +482,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-26T15:41:59.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "2ef44a5f5e859345f228",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "source": "reddit.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T15:33:02.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "0d0bf6f8f3e636556066",
@@ -328,7 +493,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T15:27:40.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "fa9a80dae9c5fcbde55b",
@@ -339,7 +504,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-26T15:19:58.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "dfdd10625a63c464ebff",
@@ -350,7 +515,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2026-12-26T15:15:50.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "7c0926dd443a62bcbbb6",
@@ -361,7 +526,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T15:13:38.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "1c664f2b5312d48287ef",
@@ -372,18 +537,18 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2026-12-26T15:12:08.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "e81b43a442df600cf05b",
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News",
       "sourceType": "hacker-news",
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2026-12-26T15:10:46.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "847b9fa40f06325c16c4",
@@ -394,7 +559,7 @@
       "sourceId": "npr-news",
       "topic": "world",
       "publishedAt": "2026-12-26T15:10:21.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     },
     {
       "id": "65849d0ae6405a97d9aa",
@@ -405,172 +570,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2026-12-26T15:05:29.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "1f2bd6be20c212860305",
-      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-26T15:04:20.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "495c1108cfb790616dc5",
-      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T15:00:25.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "abf7fd7c871abb0c38b7",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "source": "aaronfeller.substack.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T14:51:39.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "f9b623171fa8e37a164a",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T14:39:23.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "ec9cd3ff90ec429bf1e3",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-26T14:30:37.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "81a76061b8bd456c723a",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com/",
-      "source": "status.gem.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T14:28:07.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "d9b3167e908fd667db7d",
-      "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T14:03:37.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "96d888f2413f3977f8a5",
-      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:45:26.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "30be0d2a14e015f9fcc9",
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:42:22.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "f4d744cfea8a2ffbd76b",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:13:59.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "6ee02dcaad07004b239e",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/",
-      "source": "namios.dev",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2026-12-26T13:08:10.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "1a50a51f4c0107d9313b",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:05:14.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "6b54472b99ca12059eb8",
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:00:57.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "cb46cb8166726cd68bec",
-      "title": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:00:24.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
-    },
-    {
-      "id": "5248b9c0a44a36e07c87",
-      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2026-12-26T13:00:23.000Z",
-      "discoveredAt": "2026-12-26T19:03:54.925Z"
+      "discoveredAt": "2026-12-26T22:44:30.031Z"
     }
   ]
 }
