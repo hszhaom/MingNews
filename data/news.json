@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:44:28.215Z",
+  "generatedAt": "2027-01-02T01:10:00.499Z",
   "sources": [
     {
       "id": "gdelt",
@@ -45,6 +45,391 @@
   ],
   "stories": [
     {
+      "id": "1892d19e19364faf63df",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-02T00:57:57.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "cb70d6df69e565406cc4",
+      "title": "OpenAudible Has Been Discontinued",
+      "url": "https://openaudible.org/",
+      "source": "openaudible.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2027-01-02T00:52:42.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "e537754688db1c0e1193",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-02T00:48:25.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "1899df86b0560094c242",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-02T00:30:16.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "3b2f58cefed0d7bc531c",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-02T00:24:43.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "508870bd60eb1f8ce73a",
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-02T00:17:54.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "4ae260e79d36e7fa9813",
+      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "32148a5dfc904254952d",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "source": "NPR News",
+      "sourceType": "rsshub",
+      "sourceId": "npr-news",
+      "topic": "world",
+      "publishedAt": "2027-01-01T23:48:46.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "157a93b234be8f32d60e",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T23:42:46.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "45445a20ddb0dccde508",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T23:42:40.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "29e78be5269610a05c7c",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "source": "fredric-cover.me",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2027-01-01T23:40:58.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "44e80630de199c7faaef",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T23:37:25.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "34339f3d4673b7f0a6a2",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T23:32:57.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "a54c7725cb83c457accb",
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T23:14:56.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "a2a92323aa1af8db2f20",
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T22:52:42.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "5694595192a53d21720f",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T22:48:52.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "78f9c108b10709691ae0",
+      "title": "Did Iran supply Cuba with drones? What we know about US claims",
+      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T22:32:50.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "0db0a9359ef4831bb7c6",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "quantamagazine.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2027-01-01T22:25:11.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "0f1d1b94c6bded7bab47",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T22:20:53.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "f774d2a99ccc693eabc2",
+      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:59:00.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "cb781c37d52e7f5f7242",
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:54:17.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "c4a2407994f45f3faf90",
+      "title": "Several injured after truck explodes in New York",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:49:52.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "8b578f75cf3c4ecdcace",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:48:47.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "50fe0522a38844290f33",
+      "title": "New year storm hits California",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:46:06.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "779c0b76d8c561bd5467",
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:32:45.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "fb1847bd7a8892701939",
+      "title": "French police investigate new year explosion that injured dozens",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:27:54.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "d09ea14f6dcc1e93514f",
+      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "source": "The Guardian",
+      "sourceType": "rsshub",
+      "sourceId": "guardian-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T21:20:29.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "0869366599d4b2be7335",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "arxiv.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "9d8ae0dfa7a969913ff1",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T20:41:10.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "4af59a20ddcbb37e9951",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T20:38:39.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "5f9dc7460a2022c556c4",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T20:18:34.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "aaa7647d93b3762029f3",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "blog.archive.org",
+      "sourceType": "hacker-news",
+      "sourceId": "hacker-news",
+      "topic": "technology",
+      "publishedAt": "2027-01-01T20:14:16.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "c5f217dcce00e3d7e8e5",
+      "title": "Thousands take part in Dutch new year dive into sea",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T20:00:43.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "0f5644c8a894b0933321",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "sourceType": "rsshub",
+      "sourceId": "al-jazeera",
+      "topic": "world",
+      "publishedAt": "2027-01-01T19:59:05.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
+      "id": "f0985852d136cd9e2151",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "sourceType": "rsshub",
+      "sourceId": "bbc-world",
+      "topic": "world",
+      "publishedAt": "2027-01-01T19:52:32.000Z",
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
+    },
+    {
       "id": "514b3e2c65cee930f21b",
       "title": "California starts new year drenched by powerful winter storm",
       "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
@@ -53,7 +438,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2027-01-01T19:29:08.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "fec7b0dc5f1df0af9409",
@@ -64,7 +449,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2027-01-01T19:23:44.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "1e64777a64c6673f0afb",
@@ -75,29 +460,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2027-01-01T19:15:02.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "4af59a20ddcbb37e9951",
-      "title": "Truck explosion in New York City injures eight people",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T19:12:43.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "157a93b234be8f32d60e",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T19:10:11.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "a96bccb46a8cb911abdc",
@@ -108,18 +471,7 @@
       "sourceId": "hacker-news",
       "topic": "technology",
       "publishedAt": "2027-01-01T18:48:35.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "d09ea14f6dcc1e93514f",
-      "title": "Three people injured as truck explodes on Manhattan street",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T18:40:05.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "7aa463d16222eea47dfb",
@@ -130,18 +482,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2027-01-01T18:37:02.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "7128eb069081aad5ad87",
-      "title": "OoOpsie: A new project from Matt Godbolt",
-      "url": "https://ooopsie.dev/",
-      "source": "ooopsie.dev",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T18:32:25.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "cd8cabc2f9ebe7b5588b",
@@ -152,7 +493,7 @@
       "sourceId": "guardian-world",
       "topic": "world",
       "publishedAt": "2027-01-01T18:28:40.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "570f5c3fc87e238fa495",
@@ -163,7 +504,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2027-01-01T18:19:04.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "4761c0f5fb6e0cceeb96",
@@ -174,7 +515,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2027-01-01T18:18:02.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "061a3d3d66ad5527256d",
@@ -185,18 +526,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2027-01-01T17:42:13.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "c572713bfba63fe8521e",
-      "title": "Virginia governor declares state of emergency to tackle cyber threats",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T17:41:06.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "6dd555cc3a30172dc721",
@@ -207,7 +537,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2027-01-01T17:37:50.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "308f02e8e58e9c7855bf",
@@ -218,7 +548,7 @@
       "sourceId": "al-jazeera",
       "topic": "world",
       "publishedAt": "2027-01-01T17:33:51.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "334c7a56249922f744d5",
@@ -229,7 +559,7 @@
       "sourceId": "npr-news",
       "topic": "world",
       "publishedAt": "2027-01-01T17:24:12.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     },
     {
       "id": "0f6c73c345781c3ec062",
@@ -240,337 +570,7 @@
       "sourceId": "bbc-world",
       "topic": "world",
       "publishedAt": "2027-01-01T17:12:38.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "e639e2410d01c29acf84",
-      "title": "New Year floods and landslides hit Indonesia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T17:11:11.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "40df58faa15bc3a743bf",
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "source": "microsoft.github.io",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T17:06:58.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "e8ccc699ae1f77e885fc",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T17:06:40.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "a24ef947d9f92080e370",
-      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-      "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T17:06:05.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "b434dbcb58b2804422bd",
-      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-      "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T17:05:16.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "57c13339b8159720bdfe",
-      "title": "Police Christmas cards prompt suspects to hand themselves in",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T17:02:25.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "183d7e01af41811b899d",
-      "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-      "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:54:55.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "ffb91757b5f48e44dd30",
-      "title": "Israeli tanks advance in southern Syria on first day of 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:47:45.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "d23cd705a666ddb2703d",
-      "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:46:48.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "b7c7ef1c4427efcfc26f",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "lesswrong.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T16:38:30.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "8b578f75cf3c4ecdcace",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:37:30.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "00cd08ba3c96e0abd8e0",
-      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:36:22.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "e12e668664ec8a6923e4",
-      "title": "Chongqing on Cyberpunk 35mm",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "source": "shellzine.net",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T16:32:13.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "22897cfe03853ef90364",
-      "title": "Chinese astronauts ring in 2027 from orbit",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:30:47.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "6b43dc221f3b1bc3e32b",
-      "title": "Crusader Kings III and AI Use",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-      "source": "forum.paradoxplaza.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T16:24:32.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "0f1d1b94c6bded7bab47",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:22:45.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "6131fda560bf5e338838",
-      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T16:00:13.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "fb00ddea233d2ec673de",
-      "title": "Functor, Applicative, Monad",
-      "url": "https://vitez.me/functor-applicative-monad",
-      "source": "vitez.me",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T16:00:09.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "22d724466b2c34d3e2e4",
-      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:56:35.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "774992197c58c0e587a1",
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:49:49.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "26783d1c9b729e13216d",
-      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:48:31.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "526f43594b8435b991dc",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "source": "codemanship.wordpress.com",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T15:43:02.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "046a186def553f0da78c",
-      "title": "Kashmiri man mourns 28 family members killed in avalanche",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:42:13.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "5d86e8cea02cdaef1e79",
-      "title": "Cuba’s Castro makes first address since US attack",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:30:23.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "6f7ab794be5b8f72239a",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "sourceType": "rsshub",
-      "sourceId": "bbc-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:21:46.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "0f90f96247b905c66d1d",
-      "title": "Tens of thousands rally in Istanbul in support of Palestine",
-      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:14:24.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "5b127232d9d9f501a216",
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "source": "standardebooks.org",
-      "sourceType": "hacker-news",
-      "sourceId": "hacker-news",
-      "topic": "technology",
-      "publishedAt": "2027-01-01T15:09:29.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "5c63dd7277e827e4934f",
-      "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T15:01:16.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "cf59c6b2997b53d1964f",
-      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "source": "The Guardian",
-      "sourceType": "rsshub",
-      "sourceId": "guardian-world",
-      "topic": "world",
-      "publishedAt": "2027-01-01T14:59:01.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
-    },
-    {
-      "id": "9d3f19b2b0a915d1bcbd",
-      "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "sourceType": "rsshub",
-      "sourceId": "al-jazeera",
-      "topic": "world",
-      "publishedAt": "2027-01-01T14:57:25.000Z",
-      "discoveredAt": "2027-01-01T19:44:28.215Z"
+      "discoveredAt": "2027-01-02T01:10:00.499Z"
     }
   ]
 }
